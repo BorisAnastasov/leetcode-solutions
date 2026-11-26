@@ -62,6 +62,7 @@ This repository tracks my progression through core algorithmic patterns, competi
 | ------- |
 | [0022-generate-parentheses](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0435-non-overlapping-intervals](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
+| [0509-fibonacci-number](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
 ## Backtracking
 |  |
@@ -107,6 +108,7 @@ This repository tracks my progression through core algorithmic patterns, competi
 | [0009-palindrome-number](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0069-sqrtx) |
+| [0509-fibonacci-number](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -221,6 +223,7 @@ This repository tracks my progression through core algorithmic patterns, competi
 | [0002-add-two-numbers](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0206-reverse-linked-list) |
+| [0509-fibonacci-number](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -322,4 +325,8 @@ This repository tracks my progression through core algorithmic patterns, competi
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
