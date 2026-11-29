@@ -61,6 +61,7 @@ This repository tracks my progression through core algorithmic patterns, competi
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0022-generate-parentheses) |
+| [0055-jump-game](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
@@ -71,6 +72,7 @@ This repository tracks my progression through core algorithmic patterns, competi
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
@@ -81,6 +83,7 @@ This repository tracks my progression through core algorithmic patterns, competi
 | [0026-remove-duplicates-from-sorted-array](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0035-search-insert-position) |
+| [0055-jump-game](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0088-merge-sorted-array) |
