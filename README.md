@@ -62,6 +62,7 @@ This repository tracks my progression through core algorithmic patterns, competi
 | ------- |
 | [0022-generate-parentheses](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0055-jump-game](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0055-jump-game) |
+| [0198-house-robber](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0198-house-robber) |
 | [0435-non-overlapping-intervals](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
@@ -90,6 +91,7 @@ This repository tracks my progression through core algorithmic patterns, competi
 | [0136-single-number](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0162-find-peak-element) |
+| [0198-house-robber](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0198-house-robber) |
 | [0215-kth-largest-element-in-an-array](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0283-move-zeroes) |
