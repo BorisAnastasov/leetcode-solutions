@@ -100,6 +100,7 @@ This repository tracks my progression through core algorithmic patterns, competi
 | [0852-peak-index-in-a-mountain-array](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1046-last-stone-weight](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/1046-last-stone-weight) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Bit Manipulation
 |  |
@@ -160,6 +161,7 @@ This repository tracks my progression through core algorithmic patterns, competi
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
+| [1046-last-stone-weight](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/1046-last-stone-weight) |
 ## Quickselect
 |  |
 | ------- |
