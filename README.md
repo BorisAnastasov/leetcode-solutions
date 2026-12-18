@@ -70,6 +70,7 @@ This repository tracks my progression through core algorithmic patterns, competi
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0022-generate-parentheses) |
+| [0797-all-paths-from-source-to-target](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 ## Greedy
 |  |
 | ------- |
@@ -302,6 +303,7 @@ This repository tracks my progression through core algorithmic patterns, competi
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0538-convert-bst-to-greater-tree](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0538-convert-bst-to-greater-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
+| [0797-all-paths-from-source-to-target](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [0938-range-sum-of-bst](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## Breadth-First Search
@@ -312,6 +314,7 @@ This repository tracks my progression through core algorithmic patterns, competi
 | [0104-maximum-depth-of-binary-tree](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
+| [0797-all-paths-from-source-to-target](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## Binary Lifting
 |  |
@@ -336,4 +339,12 @@ This repository tracks my progression through core algorithmic patterns, competi
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0509-fibonacci-number) |
+## Graph Theory
+|  |
+| ------- |
+| [0797-all-paths-from-source-to-target](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0797-all-paths-from-source-to-target](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 <!---LeetCode Topics End-->
