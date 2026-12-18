@@ -308,6 +308,7 @@ This repository tracks my progression through core algorithmic patterns, competi
 | [0797-all-paths-from-source-to-target](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [0938-range-sum-of-bst](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1971-find-if-path-exists-in-graph](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -318,6 +319,7 @@ This repository tracks my progression through core algorithmic patterns, competi
 | [0199-binary-tree-right-side-view](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0797-all-paths-from-source-to-target](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1971-find-if-path-exists-in-graph](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -346,8 +348,13 @@ This repository tracks my progression through core algorithmic patterns, competi
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [0997-find-the-town-judge](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0997-find-the-town-judge) |
+| [1971-find-if-path-exists-in-graph](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
