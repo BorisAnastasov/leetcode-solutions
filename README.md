@@ -319,6 +319,7 @@ This repository tracks my progression through core algorithmic patterns, competi
 | [0199-binary-tree-right-side-view](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0797-all-paths-from-source-to-target](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1129-shortest-path-with-alternating-colors](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1971-find-if-path-exists-in-graph](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Lifting
 |  |
@@ -348,6 +349,7 @@ This repository tracks my progression through core algorithmic patterns, competi
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [0997-find-the-town-judge](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/0997-find-the-town-judge) |
+| [1129-shortest-path-with-alternating-colors](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1971-find-if-path-exists-in-graph](https://github.com/BorisAnastasov/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Directed Acyclic Graph
 |  |
