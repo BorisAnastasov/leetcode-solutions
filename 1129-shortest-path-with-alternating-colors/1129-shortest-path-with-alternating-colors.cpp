@@ -18,9 +18,11 @@ public:
         vector<int> visitedBlue(n, false);
         queue<pair<int, int>> q;
         q.push({0, BASE});
-        int level = 0;
+        dist[0] = 0;
+        int level = -1;
         while (!q.empty()) {
             int num = q.size();
+            level++;
             for (int i = 0; i < num; i++) {
                 auto [u, lastColor] = q.front();
                 q.pop();
@@ -48,7 +50,6 @@ public:
                     }
                 }
             }
-            level++;
         }
         return dist;
     }
